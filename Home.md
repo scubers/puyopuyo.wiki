@@ -1,1 +1,2 @@
-Welcome to the puyopuyo wiki!
+首先感谢您使用Puyopuyo，这是一个针对UIKit的一个声明式，响应式布局系统，在使用过程中如果遇到问题，或者不解，请随时提交issue。
+
